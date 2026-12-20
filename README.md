@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi everyone, I'm CleverGadget47 🧪
 
-<!--
-**CleverGadget47/CleverGadget47** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Android developer · Elixir
 
-Here are some ideas to get you started:
+> Yo 🌱 Hobbyist developer • Haskell • guitar
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💬 Ask me about self-hosting
+- 🌱 Learning Croatian and Hungarian
+- 📍 Based in Dubai, UAE
+- 🔭 Currently building a static site generator
+- Big on hot sauce
+- Collecting hobbies faster than time
+- Julia
+- Java
+- SQL
+- Swift
+- Scala
+- Perl
+- Go & PostgreSQL
+- performance
+- clean code
+
+_Thanks for stopping by!_
